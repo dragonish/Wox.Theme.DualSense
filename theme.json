@@ -1,0 +1,190 @@
+{
+  "ThemeId": "5da04821-84a1-494c-8391-c31c92eee1e5",
+  "ThemeName": "DualSense",
+  "Description": "i18n:theme_description",
+  "ThemeAuthor": "dragonish",
+  "Version": "1.0.0",
+  "MinWoxVersion": "2.4.5",
+  "SchemaVersion": 2,
+  "BaseBackgroundColor": "#FFFFFF",
+  "BaseTextColor": "#0B0B10",
+  "BaseAccentColor": "#007FFF",
+  "AppBackgroundColor": "transparent",
+  "AppBorderWidth": 0,
+  "AppBorderRadius": 0,
+  "AppPaddingTop": 0,
+  "AppPaddingRight": 0,
+  "AppPaddingBottom": 0,
+  "AppPaddingLeft": 0,
+  "QueryBoxBackgroundColor": "#FFFFFF",
+  "QueryBoxFontColor": "#0B0B10",
+  "QueryBoxCursorColor": "#007FFF",
+  "QueryBoxBorderRadius": 8,
+  "QueryBoxTextSelectionBackgroundColor": "#0B0B10",
+  "QueryBoxTextSelectionColor": "#FFFFFF",
+  "ResultItemTitleColor": "#0B0B10",
+  "ResultItemSubTitleColor": "#55565E",
+  "ResultItemTailTextColor": "#0057B8",
+  "ResultItemBorderRadius": 0,
+  "ResultItemPaddingLeft": 13,
+  "ResultItemPaddingRight": 12,
+  "ResultItemHoverBackgroundColor": "#F0F0F3",
+  "ResultItemActiveBackgroundColor": "#0B0B10",
+  "ResultItemActiveTitleColor": "#FFFFFF",
+  "ResultItemActiveSubTitleColor": "#9A9AB0",
+  "ResultItemActiveTailTextColor": "#007FFF",
+  "ResultItemActiveIndicatorColor": "#FF3F6E",
+  "ResultItemActiveIndicatorWidth": 4,
+  "ResultItemActiveIndicatorInsetLeft": 4,
+  "ResultItemActiveIndicatorInsetTop": 5,
+  "ResultItemActiveIndicatorInsetBottom": 5,
+  "ResultContainerPaddingTop": 8,
+  "ResultContainerPaddingBottom": 8,
+  "ToolbarBackgroundColor": "#FFFFFF",
+  "ToolbarBorderColor": "#D8D8DE",
+  "ToolbarFontColor": "#0B0B10",
+  "ToolbarPrimaryFontColor": "#0B0B10",
+  "ToolbarHotkeyBackgroundColor": "#FFFFFF",
+  "ToolbarHotkeyBorderColor": "#D8D8DE",
+  "ToolbarHotkeyFontColor": "#0057B8",
+  "ToolbarPrimaryHotkeyBackgroundColor": "#007FFF",
+  "ToolbarPrimaryHotkeyBorderColor": "#007FFF",
+  "ToolbarPrimaryHotkeyFontColor": "#000000",
+  "PreviewBackgroundColor": "#FFFFFF",
+  "PreviewBorderColor": "#D8D8DE",
+  "PreviewBorderRadius": 0,
+  "PreviewSplitLineColor": "#D8D8DE",
+  "PreviewPropertyTitleColor": "#0057B8",
+  "PreviewTagBackgroundColor": "#007FFF",
+  "PreviewTagBorderColor": "#007FFF",
+  "PreviewTagBorderRadius": 0,
+  "PreviewTagFontColor": "#000000",
+  "ActionContainerBackgroundColor": "#FFFFFFF2",
+  "ActionContainerBorderWidth": 0,
+  "ActionContainerBorderRadius": 8,
+  "ActionContainerDividerColor": "#D8D8DE",
+  "ActionContainerHeaderFontColor": "#0057B8",
+  "ActionQueryBoxBackgroundColor": "#FFFFFF",
+  "ActionQueryBoxBorderRadius": 0,
+  "ActionItemFontColor": "#0B0B10",
+  "ActionItemBorderRadius": 0,
+  "ActionItemHotkeyBackgroundColor": "#FFFFFF",
+  "ActionItemHotkeyBorderColor": "#D8D8DE",
+  "ActionItemHotkeyFontColor": "#0057B8",
+  "ActionItemActiveBackgroundColor": "#007FFF",
+  "ActionItemActiveFontColor": "#000000",
+  "ActionItemActiveHotkeyBackgroundColor": "#000000",
+  "ActionItemActiveHotkeyBorderColor": "#007FFF",
+  "ActionItemActiveHotkeyFontColor": "#007FFF",
+  "RefinementButtonBackgroundColor": "#FFFFFF",
+  "RefinementButtonBorderColor": "#D8D8DE",
+  "RefinementButtonFontColor": "#0B0B10",
+  "RefinementButtonIconColor": "#0B0B10",
+  "RefinementButtonHoverBackgroundColor": "#F0F0F3",
+  "RefinementButtonActiveBackgroundColor": "#0B0B10",
+  "RefinementButtonActiveBorderColor": "#0B0B10",
+  "RefinementButtonActiveFontColor": "#FFFFFF",
+  "RefinementButtonActiveIconColor": "#FFFFFF",
+  "RefinementButtonActiveHoverBackgroundColor": "#0057B8",
+  "GlanceFontColor": "#0057B8",
+  "GlanceIconColor": "#007FFF",
+  "AttentionFontColor": "#BE6C8D",
+  "AttentionIconColor": "#BE6C8D",
+  "OverlayBackgroundColor": "#FFFFFF",
+  "OverlayFontColor": "#0B0B10",
+  "SuccessColor": "#00D49A",
+  "WarningColor": "#BE6C8D",
+  "WarningTextColor": "#BE6C8D",
+  "ScrollbarThumbColor": "#C8C8D0",
+  "ScrollbarThumbHoverColor": "#007FFF",
+  "ScrollbarThumbActiveColor": "#00D49A",
+  "ScrollbarBorderRadius": 0,
+  "Surfaces": {
+    "App": {
+      "ContentInsets": {
+        "Top": 24,
+        "Right": 26,
+        "Bottom": 14,
+        "Left": 26
+      },
+      "Frame": {
+        "Source": "assets/launcher-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 160,
+          "Right": 160,
+          "Bottom": 160,
+          "Left": 160
+        },
+        "Insets": {
+          "Top": 56,
+          "Right": 56,
+          "Bottom": 56,
+          "Left": 56
+        }
+      }
+    },
+    "QueryBox": {
+      "Frame": {
+        "Source": "assets/query-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 16,
+          "Right": 16,
+          "Bottom": 16,
+          "Left": 16
+        },
+        "Insets": {
+          "Top": 8,
+          "Right": 8,
+          "Bottom": 8,
+          "Left": 8
+        }
+      }
+    },
+    "ResultItemActive": {
+      "Frame": {
+        "Source": "assets/selected-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 16,
+          "Right": 16,
+          "Bottom": 16,
+          "Left": 16
+        },
+        "Insets": {
+          "Top": 8,
+          "Right": 8,
+          "Bottom": 8,
+          "Left": 8
+        }
+      }
+    },
+    "ActionContainer": {
+      "Frame": {
+        "Source": "assets/action-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 16,
+          "Right": 16,
+          "Bottom": 16,
+          "Left": 16
+        },
+        "Insets": {
+          "Top": 8,
+          "Right": 8,
+          "Bottom": 8,
+          "Left": 8
+        }
+      }
+    }
+  },
+  "I18n": {
+    "en_US": {
+      "theme_description": "DualSense in white: the four coloured face symbols inside the thin blue line, white shell, black selected row."
+    },
+    "zh_CN": {
+      "theme_description": "DualSense 白底：四个彩色按键符号落在蓝线内侧的四个角，细蓝线点缀，选中行黑底白字。"
+    }
+  }
+}
